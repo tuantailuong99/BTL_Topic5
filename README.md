@@ -1,1 +1,1 @@
-chạy train.py để tự sinh lại file trọng số
+chạy train.py để sinh file trọng số
