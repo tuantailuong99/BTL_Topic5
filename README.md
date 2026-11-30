@@ -8,9 +8,3 @@ Mô tả ngắn gọn 2–3 dòng về bài toán, bộ dữ liệu sử dụng 
 * `train.py`: Huấn luyện mô hình và lưu trọng số (`.pth`).
 * `evaluate.py`: Đánh giá độ chính xác, vẽ ma trận nhầm lẫn và biểu đồ so sánh.
 * `predict.py`: Chạy dự đoán thử nghiệm trên dữ liệu mới.
-
-## 3. Hướng dẫn cài đặt và chạy chương trình
-**Bước 1: Cài đặt thư viện**
-```bash
-pip install torch numpy pandas scikit-learn matplotlib seaborn
-**Bước 2:
